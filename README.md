@@ -1,16 +1,29 @@
-# React + Vite
+# 🎮 Luca Sánchez — Interactive UX/UI & Front-End Portfolio
+*[English](#english) · [Español](#español)*
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+---
 
-Currently, two official plugins are available:
+<a name="english"></a>
+## 🇬🇧 English
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+An interactive, Tamagotchi-inspired personal portfolio combining **UX/UI Product Design**, **Design Systems**, and **Front-End Engineering**, featuring custom pixel-art animations and interactive case studies.
 
-## React Compiler
+> 🚧 **Status:** Currently in active development — new case studies, animations, and responsive refinements are being pushed regularly.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### ✨ Highlights & Features
+- **Interactive Retro Handheld Experience:** Custom Tamagotchi-style interface designed from scratch with responsive controls, micro-interactions, and state transitions.
+- **Hand-Crafted Pixel Art:** Original sprites and frame-by-frame animations created in **Aseprite**.
+- **UX/UI Case Studies:** End-to-end product design workflows covering user research, information architecture, wireframing, Figma Design Systems, usability testing, and front-end handoff.
+- **Clean & Scalable Architecture:** Component-driven structure built with modern front-end tooling for fast performance and maintainability.
 
-## Expanding the Oxlint configuration
+### 🛠️ Tech Stack & Design Tools
+- **Front-End:** React, Vite, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS
+- **Design & Prototyping:** Figma (Variables, Auto Layout, Design Systems, Interactive Prototyping)
+- **Pixel Art & Motion:** Aseprite, Adobe After Effects, Adobe Illustrator & Photoshop
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### 🚀 Running Locally
+```bash
+git clone [https://github.com/Cono01/portfolio.git](https://github.com/Cono01/portfolio.git)
+cd portfolio
+npm install
+npm run dev
